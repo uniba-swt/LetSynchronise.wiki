@@ -1,0 +1,1 @@
+We can extend the simple LET model with system-level elements, such as devices and network protocols.
